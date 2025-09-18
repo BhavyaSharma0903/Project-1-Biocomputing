@@ -1,0 +1,2 @@
+Translation_of_CDS: MEEPQSDPSV
+UniProt (first 10): MEEPQSDPSV

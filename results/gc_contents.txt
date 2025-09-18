@@ -1,0 +1,5 @@
+TP53_chimpanzee.fasta: GC% = 97.5452
+TP53_fruitfly.fasta: GC% = 88.9838
+TP53_human.fasta: GC% = 97.5347
+TP53_mouse.fasta: GC% = 96.5217
+TP53_rat.fasta: GC% = 89.9302

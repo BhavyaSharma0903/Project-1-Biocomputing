@@ -1,0 +1,5 @@
+>NC_072417.2:c18198707-18180360 TP53 [organism=Pan troglodytes] [GeneID=455214] [chromosome=19]
+>NT_033777.3:c23054082-23049657 p53 [organism=Drosophila melanogaster] [GeneID=2768677] [chromosome=3R]
+>NC_000017.11:c7687490-7668421 TP53 [organism=Homo sapiens] [GeneID=7157] [chromosome=17]
+>NC_000077.7:69471174-69482699 Trp53 [organism=Mus musculus] [GeneID=22059] [chromosome=11]
+>NC_086028.1:54798871-54810300 Tp53 [organism=Rattus norvegicus] [GeneID=24842] [chromosome=10]

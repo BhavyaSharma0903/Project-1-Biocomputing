@@ -1,0 +1,24 @@
+Longest sequence ID: >XP_050621303.1 cellular tumor antigen p53 isoform X1 [Macaca thibetana thibetana]
+Length: 490
+
+Amino Acid Frequencies:
+N	16
+A	31
+P	52
+C	16
+D	21
+Q	18
+E	29
+R	45
+S	52
+F	13
+G	34
+T	26
+H	15
+I	8
+V	25
+W	4
+K	26
+Y	10
+L	34
+M	15
